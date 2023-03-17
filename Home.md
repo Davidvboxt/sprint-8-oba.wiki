@@ -9,3 +9,7 @@ Tijdens de analysefase hebben wij als groepje een debriefing gedaan met de opdra
 
 
 ## Bouwfase
+Om te kunnen bouwen hebben wij de data van de Oba nodig. Dit krijgen we doormiddel van de data uit een database te halen, namelijk een API. Dit doe ik door code te schrijven in mijn index.js 
+
+Door bijvoorbeeld een route te maken voor mijn index moest fetch json gebruiken. Dit doe ik ook doormiddel van een url die ik een varibale naam geef.
+![image](https://user-images.githubusercontent.com/112856021/225884143-620dfbcb-c733-4744-a9b9-78c330dc304a.png)
